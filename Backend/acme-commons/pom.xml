@@ -3,12 +3,12 @@
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <modelVersion>4.0.0</modelVersion>
   <parent>
-    <groupId>com.wwun.acme</groupId>
-    <artifactId>acme-shop</artifactId>
+    <groupId>com.loom.nest</groupId>
+  <artifactId>loom-product-shop</artifactId>
     <version>1.0.0</version>
   </parent>
-  <groupId>com.wwun.acme</groupId>
-  <artifactId>acme-commons</artifactId>
+  <groupId>com.loom.nest</groupId>
+  <artifactId>loom-commons</artifactId>
   <version>1.0-SNAPSHOT</version>
   <name>acme-commons</name>
   <dependencies>
