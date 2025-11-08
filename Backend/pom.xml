@@ -107,7 +107,7 @@
     </dependency>
   </dependencies>
   <modules>
-    <module>acme-commons</module>
+    <module>loom-commons</module>
     <module>config-server</module>
     <module>eureka-server</module>
     <module>api-gateway-server</module>
