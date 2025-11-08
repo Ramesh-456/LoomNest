@@ -19,6 +19,7 @@ public class SecurityConfig {
             .requestMatchers("/api/products/health").permitAll()
             .requestMatchers("/actuator/**").permitAll()
             .requestMatchers("/v3/api-docs/**").permitAll()
+            .requestMatchers("/api/products").permitAll()
             .anyRequest().authenticated())
             .addFilterBefore(jwtAuthFilter, UsernamePasswordAuthenticationFilter.class)
             .csrf(csrf -> csrf.disable())

@@ -40,7 +40,7 @@ public class ProductController {
         this.productMapper = productMapper;
     }
 
-    @PreAuthorize("hasAnyRole('ADMIN', 'USER')")
+//    @PreAuthorize("hasAnyRole('ADMIN', 'USER')")
     @GetMapping
     public ResponseEntity<List<ProductResponseDTO>> getAllProducts(){
         return ResponseEntity.status(HttpStatus.OK).body(productService.findAll()
