@@ -1,5 +1,5 @@
 <configuration>
-	 <property name="LOG_PATH" value="/E:/Ramesh/Logs/LoomNest"/>  <!-- or /var/logs/product if Linux -->
+	 <property name="LOG_PATH" value="E:/Ramesh/Logs/LoomNest"/>  <!-- or /var/logs/product if Linux -->
     <property name="LOG_FILE" value="${LOG_PATH}/order-service.log"/>
     
 	<appender name="myConsoleAppender" class="ch.qos.logback.core.ConsoleAppender">
