@@ -1,5 +1,5 @@
 <configuration>
-	 <property name="LOG_PATH" value="/E:/Ramesh/Logs/LoomNest"/>  <!-- or /var/logs/product if Linux -->
+	 <property name="LOG_PATH" value="E:/Ramesh/Logs/LoomNest"/>  <!-- or /var/logs/product if Linux -->
     <property name="LOG_FILE" value="${LOG_PATH}/user-service.log"/>
     
 	<appender name="myConsoleAppender" class="ch.qos.logback.core.ConsoleAppender">
@@ -10,7 +10,7 @@
         </encoder>
 	</appender>
 	<appender name = "myFileAppender" class="ch.qos.logback.core.rolling.RollingFileAppender">
-       <file>${LOG_FILE}</file>
+       <file>${LOG_FILE}</file>	
        <append>true</append>
         <rollingPolicy class="ch.qos.logback.core.rolling.SizeAndTimeBasedRollingPolicy">
             <fileNamePattern>${LOG_PATH}/user-service-%d{yy-MM-dd_HH-mm}.%i.log</fileNamePattern>
