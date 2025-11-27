@@ -21,6 +21,8 @@ export class WebSocketService {
       connectHeaders: { 'X-AUTH-TOKEN': 'websocket' },
       debug: () => {},
       reconnectDelay: 5000,
+      heartbeatIncoming: 1000,
+      heartbeatOutgoing: 1000,
       onConnect: (frame) => {
         console.log(frame)
         this.connected.set(true);
